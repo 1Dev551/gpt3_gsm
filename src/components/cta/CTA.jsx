@@ -4,7 +4,7 @@ import './cta.css';
 const CTA = () => {
   return (
     <div>
-      <div className='gpt3__cta section__margin section__padding'>
+      <div className='gpt3__cta section__margin'>
         <div className='gpt3__cta-content'>
           <p>
             Request Early Access to Get Started
